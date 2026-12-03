@@ -1,0 +1,9 @@
+dependencies:
+  idf:
+    version: ">=5.4.0"
+
+  espressif/qrcode:
+    version: "*"
+
+  espressif/esp_rainmaker:
+    path: E:/esp-rainmaker/components/esp_rainmaker

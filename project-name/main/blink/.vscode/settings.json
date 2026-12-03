@@ -1,0 +1,14 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "f:\\ESP\\v5.4.3\\esp-idf",
+  "idf.toolsPathWin": "f:\\.espressif",
+  "idf.pythonInstallPath": "f:\\.espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "files.associations": {
+    "*.cpp": "cpp",
+    "gpio.h": "c"
+  },
+  "idf.portWin": "COM11",
+  "idf.openOcdConfigs": [
+    "board/esp32c3-builtin.cfg"
+  ]
+}

@@ -1,0 +1,15 @@
+
+## IDF Component Manager Manifest File
+
+dependencies:
+  ## Required IDF version
+  idf:
+    version: '>=4.1.0'
+
+  ## QR Code component
+  espressif/qrcode: '*'
+
+  ## ESP RainMaker
+  espressif/esp_rainmaker:
+    path: E:/esp-rainmaker/components/esp_rainmaker
+

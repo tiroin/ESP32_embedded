@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "PWM_test",
+			"path": "../PWM_test"
+		},
+		{
+			"name": "ADC_test1",
+			"path": "../ADC_test1"
+		},
+		{
+			"name": "Timer_hongngoai",
+			"path": "../Timer_hongngoai"
+		}
+	],
+	"settings": {}
+}

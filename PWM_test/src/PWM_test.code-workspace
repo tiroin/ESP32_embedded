@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"name": "Analogbutton_led",
+			"path": "C:/Users/ASUS/OneDrive - The University of Technology/Tài liệu/PlatformIO/Projects/Analogbutton_led"
+		},
+		{
+			"name": "PWM_button_led",
+			"path": "../../PWM_button_led"
+		}
+	],
+	"settings": {}
+}

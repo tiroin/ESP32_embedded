@@ -1,0 +1,12 @@
+# Name,    Type, SubType, Offset,   Size,    Flags
+otadata,   data, ota,     ,         0x2000,
+phy_init,  data, phy,     ,         0x1000,
+
+# Never mark sec_cert as an encrypted partition
+sec_cert,  0x3F, ,        ,         0x3000,
+
+ota_0,     app,  ota_0,   0x10000,  1280K,
+ota_1,     app,  ota_1,   ,         1280K,
+
+nvs,       data, nvs,     ,         0xA000,
+fctry,     data, nvs,     ,         0x6000,
